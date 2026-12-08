@@ -12,7 +12,7 @@
   "modes": ["learner", "classroom"],
   "uses": ["storage"],
   "skills": {
-    "afkoeling": { "label": "Afkoeling en isolatie", "goals": ["wo.wetenschap.warmte"] }
+    "afkoeling": { "label": "Afkoeling en isolatie", "goals": ["so2:dubbele-sc6-06-29", "so2:doorstroom-sc6-06-47"] }
   },
   "milestones": {
     "first_brew": "Eerste Thee-onderzoeker: kook water en giet het in de thermos",
